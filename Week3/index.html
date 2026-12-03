@@ -1,1 +1,279 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>San Julian Integrated School | SJIS</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="home">
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <img src="logo.jpg" alt="SJIS Logo" class="campus-logo">
+            <h1>San Julian Integrated School</h1>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#program">PROGRAM</a></li>
+                <li><a href="#community">COMMUNITY</a></li>
+                <li><a href="#announcement">ANNOUNCEMENT</a></li>
+                <li><a href="#enrollment">ENROLLMENT</a></li>
+                <li><a href="#contact">CONTACT US</a></li>
+                <li><a href="#login">LOG IN</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <!-- ABOUT SECTION -->
+        <section class="campus-notice" id="about">
+
+            <h2>Welcome to San Julian Integrated School</h2>
+
+            <p class="section-description">
+                Welcome to SJIS! Discover school activities, programs,
+                announcements, and important updates for our students,
+                parents, teachers, and community.
+            </p>
+
+            <div class="notices">
+
+                <!-- NOTICE 1 -->
+                <article class="notice">
+                    <img src="img.jpg" alt="School Activities">
+
+                    <div class="notice-info">
+                        <h3>School Activities</h3>
+                        <p>
+                            Explore different activities and events
+                            organized by San Julian Integrated School.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- NOTICE 2 -->
+                <article class="notice" id="community">
+                    <img src="imgg.jpg" alt="Student Development">
+
+                    <div class="notice-info">
+                        <h3>Student Development</h3>
+                        <p>
+                            Discover the faculty and student development
+                            activities of our school.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- NOTICE 3 -->
+                <article class="notice">
+                    <img src="images.jpg" alt="School Alumni">
+
+                    <div class="notice-info">
+                        <h3>School Community</h3>
+                        <p>Celebrating our Alumni 2026.</p>
+                    </div>
+                </article>
+
+                <!-- NOTICE 4 -->
+                <article class="notice text-notice" id="program">
+
+                    <div class="notice-info">
+                        <h3>Academic Programs</h3>
+                        <p>
+                            Learn about the academic programs and
+                            learning opportunities offered by SJIS.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!-- NOTICE 5 -->
+                <article class="notice text-notice" id="enrollment">
+
+                    <div class="notice-info">
+                        <h3>Enrollment Information</h3>
+                        <p>
+                            Stay informed about enrollment schedules,
+                            requirements, and registration announcements.
+                        </p>
+                        <a href="#contact" class="read-button">
+                            Ask About Enrollment
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- NOTICE 6 -->
+                <article class="notice text-notice" id="announcement">
+
+                    <div class="notice-info">
+                        <h3>School Announcements</h3>
+                        <p>
+                            Check this section for important reminders
+                            and the latest school updates.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT FORM -->
+        <section class="content" id="contact">
+
+            <h2>Contact and Inquiries</h2>
+
+            <p class="form-description">
+                Have a question or concern? Send your message below.
+            </p>
+
+            <form action="mailto:school@example.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <label for="title">Subject:</label>
+
+                <input
+                    type="text"
+                    id="title"
+                    name="Subject"
+                    placeholder="Enter subject"
+                    required
+                >
+
+                <label for="message">Message:</label>
+
+                <textarea
+                    id="message"
+                    name="Message"
+                    placeholder="Write your inquiry here..."
+                    required
+                ></textarea>
+
+                <button type="submit">SUBMIT INQUIRY</button>
+
+            </form>
+
+        </section>
+
+        <!-- LOGIN SECTION -->
+        <section class="content login-section" id="login">
+
+            <h2>Student / Teacher Login</h2>
+
+            <p class="form-description">
+                Enter your account information below.
+            </p>
+
+            <form action="#login" method="get">
+
+                <label for="email">Email Address:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="password">Password:</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit">LOG IN</button>
+
+                <a href="#home" class="back-button">
+                    BACK TO HOME
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>Important School Dates</h2>
+
+        <div class="table-container">
+
+            <table>
+
+                <caption>School Schedule</caption>
+
+                <thead>
+                    <tr>
+                        <th>Activity</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Enrollment</td>
+                        <td>To be announced</td>
+                    </tr>
+
+                    <tr>
+                        <td>School Activities</td>
+                        <td>To be announced</td>
+                    </tr>
+
+                    <tr>
+                        <td>Project Submission</td>
+                        <td>To be announced</td>
+                    </tr>
+
+                    <tr>
+                        <td>Examinations</td>
+                        <td>To be announced</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </aside>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h2>San Julian Integrated School</h2>
+
+        <p>SJIS | All Rights Reserved</p>
+
+        <a href="#home">BACK TO TOP ↑</a>
+
+    </footer>
+
+</body>
+</html>
