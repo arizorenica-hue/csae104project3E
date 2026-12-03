@@ -1,1 +1,336 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Santo Tomas National High School Campus Portal">
+    <title>STNHS Campus Portal | San Julian Integrated School</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body class="splash-active">
+
+    <!-- SPLASH SCREEN -->
+    <section id="splash" class="splash-screen">
+        <div class="splash-content">
+            <img src="logo.jpg" alt="STNHS Logo" class="splash-logo">
+            <h1>San Julian Integrated School</h1>
+            <p>SJIS Campus Portal</p>
+            <div class="splash-loader"><span></span></div>
+        </div>
+    </section>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img src="logo.jpg" alt="Campus Logo" class="campus-logo">
+            <div class="logo-text">
+                <h1>San Julian Integrated School</h1>
+                <p>SJIS Campus Portal</p>
+            </div>
+        </div>
+
+        <nav class="navbar" aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#program">PROGRAM</a></li>
+                <li><a href="#community">COMMUNITY</a></li>
+                <li><a href="#noticeList">ANNOUNCEMENT</a></li>
+                <li><a href="#deadlines">ENROLLMENT</a></li>
+                <li><a href="#contact">CONTACT US</a></li>
+                <li><a href="#login" id="loginLink" class="login-link">LOG IN</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <span id="userStatus" class="user-status">Guest</span>
+            <button id="themeToggle" class="theme-toggle"
+                    type="button" aria-label="Switch to dark mode">🌙</button>
+            <button id="logoutButton" class="logout-button"
+                    type="button" hidden>LOG OUT</button>
+        </div>
+    </header>
+
+    <main class="container" id="home">
+
+        <!-- CAMPUS CAROUSEL -->
+        <section class="campus-carousel" id="campusCarousel"
+                 aria-label="Campus highlights">
+
+            <div class="carousel-viewport">
+
+                <article class="carousel-slide is-active">
+                    <img src="images.jpg" alt="San Julian Integrated School">
+                    <div class="carousel-caption">
+                        <p class="carousel-kicker">Welcome to SJIS</p>
+                        <h2>Welcome to Alumni</h2>
+                        <p>Alumni 2026.</p>
+                    </div>
+                </article>
+
+                <article class="carousel-slide">
+                    <img src="img.jpg" alt="SSJIS student achievements">
+                    <div class="carousel-caption">
+                        <p class="carousel-kicker">Student Achievement</p>
+                        <h2>Celebrating SJIS Learners</h2>
+                        <p>Recognizing the effort, creativity, and achievements of our students.</p>
+                    </div>
+                </article>
+
+                <article class="carousel-slide">
+                    <img src="imgg.jpg" alt="Learning activities at SJIS">
+                    <div class="carousel-caption">
+                        <p class="carousel-kicker">Faculty SJIS</p>
+                        <h2>The Faculty</h2>
+                        <p>Faculty Member.</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <button class="carousel-control carousel-previous"
+                    type="button" aria-label="Previous slide">‹</button>
+
+            <button class="carousel-control carousel-next"
+                    type="button" aria-label="Next slide">›</button>
+
+            <div class="carousel-indicators">
+                <button class="carousel-indicator is-active"
+                        type="button" aria-label="Show slide 1"></button>
+                <button class="carousel-indicator"
+                        type="button" aria-label="Show slide 2"></button>
+                <button class="carousel-indicator"
+                        type="button" aria-label="Show slide 3"></button>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="content" id="about">
+            <h2>About Our School</h2>
+            <p class="section-description">
+                San Julian Integrated School is a learning community
+                committed to supporting students through education,
+                school activities, and opportunities for growth.
+            </p>
+        </section>
+
+        <!-- ANNOUNCEMENTS -->
+        <section class="campus-notice">
+            <h2>SJIS Announcements</h2>
+            <p class="section-description">
+                Stay updated with school announcements, academic activities,
+                events, and important information.
+            </p>
+
+            <div class="search-container">
+                <input type="search" id="search"
+                       placeholder="Search announcements..."
+                       aria-label="Search announcements">
+            </div>
+
+            <div class="image-container" id="noticeList"></div>
+        </section>
+
+        <!-- DEADLINES -->
+        <section class="sidebar" id="deadlines">
+            <h2>Important Deadlines</h2>
+
+            <div class="table-container">
+                <table>
+                    <caption>SJIS Academic Schedule</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Activity</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Enrollment</td><td>Nov. 25</td></tr>
+                        <tr><td>Project Submission</td><td>Nov. 28</td></tr>
+                        <tr><td>Registration</td><td>Dec. 02</td></tr>
+                        <tr><td>Examinations</td><td>Dec. 10</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- PROGRAM -->
+        <section class="content" id="program">
+            <h2>School Programs</h2>
+            <p class="section-description">
+                Explore academic programs, learning activities, student
+                development, and other school opportunities.
+            </p>
+
+            <div class="program-grid">
+                <article class="program-card">
+                    <h3>Academic Activities</h3>
+                    <p>Activities that support student learning and development.</p>
+                </article>
+
+                <article class="program-card">
+                    <h3>Student Development</h3>
+                    <p>Opportunities to develop student skills and talents.</p>
+                </article>
+
+                <article class="program-card">
+                    <h3>School Events</h3>
+                    <p>Updates about school celebrations and activities.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- COMMUNITY / POST NOTICE -->
+        <section class="content" id="community">
+            <h2>Post a Notice</h2>
+            <p class="section-description">
+                Share important announcements with the SJIS community.
+            </p>
+
+            <form id="noticeForm">
+                <label for="title">Notice Title</label>
+                <input type="text" id="title" maxlength="100"
+                       placeholder="Enter notice title" required>
+
+                <label for="message">Notice Message</label>
+                <textarea id="message" maxlength="2000"
+                          placeholder="Write your announcement here..."
+                          required></textarea>
+
+                <button type="submit" class="primary-button">Post Notice</button>
+            </form>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="content" id="contact">
+            <h2>Contact Us</h2>
+            <p class="section-description">
+                For official school information and inquiries, please
+                contact the San Julian Integrated School office.
+            </p>
+            <p><strong>School:</strong> San Julian Integrated School</p>
+            <p><strong>Portal:</strong> SJIS Campus Portal</p>
+        </section>
+
+    </main>
+
+    <!-- LOGIN MODAL -->
+    <div class="login-modal" id="loginModal" aria-hidden="true">
+
+        <div class="login-card" role="dialog" aria-modal="true"
+             aria-labelledby="loginTitle">
+
+            <button type="button" class="close-login"
+                    id="closeLogin" aria-label="Close login">&times;</button>
+
+            <!-- LOGIN VIEW -->
+            <div id="loginView" class="auth-view">
+
+                <div class="login-icon">🎓</div>
+                <h2 id="loginTitle">SJIS Portal Login</h2>
+
+                <p class="login-description">
+                    Sign in to your Campus Portal account.
+                </p>
+
+                <form id="loginForm">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail"
+                           placeholder="Enter your email"
+                           autocomplete="username" required>
+
+                    <label for="loginPassword">Password</label>
+
+                    <div class="password-wrapper">
+                        <input type="password" id="loginPassword"
+                               placeholder="Enter your password"
+                               autocomplete="current-password" required>
+
+                        <button type="button" id="showPassword"
+                                class="show-password">Show</button>
+                    </div>
+
+                    <p id="loginMessage" class="login-message"
+                       role="status"></p>
+
+                    <button type="submit" class="login-submit">Log In</button>
+                </form>
+
+                <p class="auth-switch-copy">
+                    Don't have an account?
+                    <button type="button" id="showSignup" class="auth-switch">
+                        Create an account
+                    </button>
+                </p>
+
+                <p class="demo-credentials">
+                    Demo account:<br>
+                    <strong>student@campus.edu</strong><br>
+                    <strong>campus123</strong>
+                </p>
+            </div>
+
+            <!-- SIGNUP VIEW -->
+            <div id="signupView" class="auth-view" hidden>
+
+                <div class="login-icon">📝</div>
+                <h2 id="signupTitle">Create an Account</h2>
+
+                <p class="login-description">
+                    Register for a demo Campus Portal account.
+                </p>
+
+                <form id="signupForm">
+
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName"
+                           placeholder="Enter your full name"
+                           maxlength="100" required>
+
+                    <label for="signupEmail">Email Address</label>
+                    <input type="email" id="signupEmail"
+                           placeholder="Enter your email" required>
+
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword"
+                           placeholder="At least 8 characters"
+                           minlength="8" required>
+
+                    <label for="signupConfirmPassword">Confirm Password</label>
+                    <input type="password" id="signupConfirmPassword"
+                           placeholder="Confirm your password"
+                           minlength="8" required>
+
+                    <p id="signupMessage" class="login-message"
+                       role="status"></p>
+
+                    <button type="submit" class="login-submit">
+                        Create Account
+                    </button>
+                </form>
+
+                <p class="auth-switch-copy">
+                    Already have an account?
+                    <button type="button" id="backToLogin" class="auth-switch">
+                        Log in
+                    </button>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="campusToast" class="campus-toast" role="status"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>San Julian Integrated School</h2>
+        <p>SJIS Campus Portal | All Rights Reserved</p>
+        <small>School announcements and information for the SJIS community.</small>
+    </footer>
+
+</body>
+</html>
